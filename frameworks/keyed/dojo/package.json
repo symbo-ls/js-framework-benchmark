@@ -18,7 +18,7 @@
   "devDependencies": {
     "@dojo/cli": "8.0.0",
     "@dojo/cli-build-app": "8.0.0",
-    "postcss": "^8.4.26",
+    "postcss": "^8.5.10",
     "typescript": "5.1.6"
   },
   "prettier": {
